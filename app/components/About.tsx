@@ -87,7 +87,7 @@ export default function About() {
       <motion.div
         className={`w-full ${
           isMobile ? "pt-[54px]" : " py-[60px]"
-        } flex  flex-col gap-[24px] items-center`}
+        } flex  flex-col gap-[24px] items-center h-135`}
         layout
       >
         <motion.div
@@ -110,8 +110,8 @@ export default function About() {
           <motion.div
             className="flex flex-col gap-[24px]"
             variants={{
-              open: { rotate: -15, marginRight: 130 },
-              closed: { rotate: 0, marginRight: 0 },
+              open: { x: "-150px" },
+              closed: { x: 0 },
             }}
             transition={{ duration: 1 }}
           >
@@ -121,8 +121,8 @@ export default function About() {
           <motion.div
             className="flex flex-col gap-[24px]"
             variants={{
-              open: { rotate: 15, marginLeft: 130 },
-              closed: { rotate: 0, marginLeft: 0 },
+              open: { x: "150px" },
+              closed: { x: 0 },
             }}
             transition={{ duration: 1 }}
           >

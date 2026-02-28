@@ -19,6 +19,18 @@ export const IsMobileContext = createContext<boolean | null>(null);
 
 export const projectList = [
   {
+    title: "FullStack Url shortener",
+    features: [
+      "Secure user authentication (sign up, login, logout) using NextAuth",
+      "Url shortening",
+      "Paginated dashboard",
+      "Click Tracking",
+    ],
+    tech: ["Next JS", "TypeScript", "Tailwind CSS", "Prisma- PostgresSQL"],
+    url: "https://farida-url-shortener.netlify.app/",
+    github: "https://github.com/phareedahadamu/url-shortener",
+  },
+  {
     title: "Text Translator & Summarizer",
     features: [
       "Language detection",
@@ -34,22 +46,7 @@ export const projectList = [
       "Chromes AI API (Language Detector, Translator, Summarizer)",
     ],
     url: "https://texttranslatorsummarizer-faridaadamu.netlify.app/",
-  },
-  {
-    title: "To-do App",
-    features: [
-      "Secure user authentication (sign up, login, logout) using NextAuth",
-      "Full CRUD task management with persistent storage and user-scoped access.",
-      "Motion-driven UI interactions for a smooth, responsive user experience.",
-    ],
-    tech: [
-      "Next JS",
-      "TypeScript",
-      "Tailwind CSS",
-      "Motion.dev",
-      "Prisma- PostgresSQL",
-    ],
-    url: "",
+    github: "https://github.com/phareedahadamu/translator-summarizer",
   },
 ];
 
@@ -88,7 +85,7 @@ export const tools = [
 
 export const handleScroll = (
   section: string,
-  sectionRefs: React.RefObject<(HTMLElement | null)[]> | null
+  sectionRefs: React.RefObject<(HTMLElement | null)[]> | null,
 ) => {
   if (!sectionRefs) return;
 

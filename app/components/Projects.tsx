@@ -2,6 +2,7 @@
 import { motion } from "motion/react";
 import { useState, useContext } from "react";
 import { projectList, IsMobileContext } from "../constants";
+import Link from "next/link";
 export default function Projects() {
   const isMobile = useContext(IsMobileContext);
   const [activeProject, setActiveProject] = useState(0);
@@ -84,13 +85,22 @@ export default function Projects() {
                 </div>
               </div>
             </div>
-            <a
-              href={p.url}
-              target="_blank"
-              className="text-sm text-lilac-100 hover:scale-[1.02] transition-transform duration-200"
-            >
-              View project <span>➜</span>
-            </a>
+            <div className="w-full justify-between items-center flex pr-4 pt-6">
+              <Link
+                href={p.url}
+                target="_blank"
+                className="text-sm text-lilac-100 hover:scale-[1.02] transition-transform duration-200"
+              >
+                View project <span>➜</span>
+              </Link>
+              <Link
+                href={p.github}
+                target="_blank"
+                className="text-sm text-white hover:scale-[1.02] transition-transform duration-200"
+              >
+                View code <span>➜</span>
+              </Link>
+            </div>
           </motion.div>
         </div>
       </motion.div>
